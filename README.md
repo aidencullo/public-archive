@@ -1,13 +1,7 @@
-# Public Archive
+# The Library of the Internet
 
-A clearing house for public documents. One central place, easy to grab a PDF and download it.
+Twenty public books and essays. Click a title for a short description, then download the PDF.
 
 Live site: https://aidencullo.github.io/public-archive/
 
-## Documents
-
-1. **In Praise of Idleness and Other Essays** — Bertrand Russell, 1935
-   - Full book: 229 pages, 10.4 MB scan, via Internet Archive (Digital Library of India, item `in.ernet.dli.2015.458601`)
-   - Title essay only: 5 pages, 120 KB
-
-This site links to the source copy on the Internet Archive rather than re-hosting the file.
+All PDFs link to their source copy on the Internet Archive rather than being re-hosted here.
