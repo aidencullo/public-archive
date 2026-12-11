@@ -1,6 +1,6 @@
 # The Library of the Internet
 
-Seventy-seven public books and essays. Click a title for a short description, then download the PDF.
+One hundred public books and essays. Click a title for a short description, then download the PDF.
 
 Live site: https://aidencullo.github.io/public-archive/
 
